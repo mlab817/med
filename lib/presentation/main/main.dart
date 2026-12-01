@@ -61,7 +61,7 @@ class _MainPageState extends State<MainPage> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           Text(AppStrings.helloThere,
-              style: Theme.of(context).textTheme.subtitle2),
+              style: Theme.of(context).textTheme.titleSmall),
           Text(
             "Today is $formattedDate",
             style: const TextStyle(

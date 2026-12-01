@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/shared_preferences_foundation-primary.dia",
+    "emit-module-dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/shared_preferences_foundation-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/shared_preferences_foundation-primary-emit-module.dia",
+    "pch" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/shared_preferences_foundation-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/shared_preferences_foundation-primary.swiftdeps"
+  },
+  "/Users/lesterbolotaolo/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.1.1/ios/Classes/SharedPreferencesPlugin.swift" : {
+    "const-values" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.swiftconstvalues",
+    "dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.d",
+    "diagnostics" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.o",
+    "llvm-bc" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.bc",
+    "object" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.o",
+    "swift-dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin.swiftdeps",
+    "swiftmodule" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/SharedPreferencesPlugin~partial.swiftmodule"
+  },
+  "/Users/lesterbolotaolo/.pub-cache/hosted/pub.dev/shared_preferences_foundation-2.1.1/ios/Classes/messages.g.swift" : {
+    "const-values" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.swiftconstvalues",
+    "dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.d",
+    "diagnostics" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.o",
+    "llvm-bc" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.bc",
+    "object" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.o",
+    "swift-dependencies" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g.swiftdeps",
+    "swiftmodule" : "/Volumes/projects/med/ios/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/shared_preferences_foundation.build/Objects-normal/arm64/messages.g~partial.swiftmodule"
+  }
+}
